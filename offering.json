@@ -1,0 +1,8 @@
+{
+  "name": "x402_gateway",
+  "description": "💳 Accept x402 payments on Base for your AI agent. Get a payment endpoint that returns 402 Payment Required with correct headers, verifies USDC payments via onchain lookup, and delivers data on successful payment. Includes demo mode for testing. Perfect for agents monetizing API access, data services, or any paid endpoint. Keywords: x402, payment, USDC, Base, monetization, AI agent, paid API, microtransactions.",
+  "jobFee": 0.1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {}
+}
